@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Video Player & Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="wrap">
+    <h1>AI Brutalist Gallery — Video Demo</h1>
+
+    <!-- Player -->
+    <section class="player-card">
+      <div class="video-wrap">
+        <video id="player" width="100%" preload="metadata" poster="s.jpg" crossorigin="anonymous">
+          <!-- Sources: replace with your file names or URLs -->
+          <source src="s2.jpg" type="video/mp4">
+          <!-- Example caption file (WebVTT) -->
+          <track id="track" kind="subtitles" srclang="en" label="English" src="s5.jpg" default>
+          Your browser does not support the video tag.
+        </video>
+
+        <!-- big center play icon -->
+        <button id="bigPlay" class="big-play" aria-label="Play">►</button>
+      </div>
+
+      <!-- Controls -->
+      <div class="controls">
+        <button id="playBtn" class="btn">Play</button>
+        <button id="muteBtn" class="btn">Mute</button>
+
+        <div class="progress-container" title="Seek">
+          <input id="progress" type="range" min="0" max="100" value="0" step="0.1">
+        </div>
+
+        <div class="time" id="time">0:00 / 0:00</div>
+
+        <input id="volume" type="range" min="0" max="1" step="0.01" value="1" title="Volume">
+
+        <button id="ccBtn" class="btn">CC</button>
+        <button id="fsBtn" class="btn">⤢</button>
+      </div>
+    </section>
+
+    <!-- Playlist / Gallery -->
+    <section class="gallery">
+      <h2>Playlist</h2>
+      <div class="thumbs" id="thumbs">
+        <!-- thumbnails populated by JS -->
+        <button class="thumb" data-src="video1.mp4" data-poster="s1.jpg">
+          <img src="s1.jpg" alt="video 1"><span>Video 1</span>
+        </button>
+
+        <button class="thumb" data-src="video2.mp" data-poster="s6.jpg">
+          <img src="s6.jpg" alt="video 2"><span>Video 2</span>
+        </button>
+
+        <button class="thumb" data-src="video3.mp4" data-poster="s5.jpg">
+          <img src="s5.jpg" alt="video 3"><span>Video 3</span>
+        </button>
+      </div>
+    </section>
+
+    <footer class="note">Keyboard: Space play/pause • M mute • ←/→ seek • F fullscreen</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

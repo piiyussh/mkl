@@ -1,0 +1,76 @@
+<!--Real-Time Clock
+Show a digital clock that updates every second
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: monospace;
+            text-align: center;
+            margin-top: 100px;
+        }
+        #clock {
+            font-size: 40px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Real-Time Clock</h1>
+    <div id="clock"></div>
+    <script>
+        function showTime() {
+            const now = new Date();
+            document.getElementById("clock").textContent = now;
+        }
+        setInterval(showTime, 1000);
+        showTime();
+    </script>
+</body>
+</html>-->
+
+<!--Dark/Light Mode Toggle-->
+<!--Create a button to switch between dark and light mode.-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background: white;
+            color: black;
+            transition: 0.4s;
+            text-align: center;
+            margin-top: 100px;
+        }
+        .dark {
+            background: #222;
+            color: white;
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            background: black;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Dark / Light Mode</h1>
+    <button onclick="toggleMode()">Toggle Mode</button>
+    <script>
+        function toggleMode() {
+            document.body.classList.toggle("dark");
+        }
+    </script>
+</body>
+</html>
